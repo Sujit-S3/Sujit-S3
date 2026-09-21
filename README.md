@@ -34,8 +34,8 @@ A scalable productivity tool featuring Socket.IO real-time sync, role-based acce
 
 ### [zepto-data-ai-platform](https://github.com/Sujit-S3/zepto-data-ai-platform)
 **E-Commerce Data Pipeline & AI Support Agent**
-A full data engineering and AI automation platform that scrapes, processes, and structures product catalogs, leveraging a LangChain AI graph for intelligent customer support.
-*Python, LangChain, Pinecone, Bright Data, OpenAI*
+A complete Data Engineering and ML Capstone Project covering a full AI/ML stack: scraping book catalogs to an SQLite database, training predictive models on customer data, and building an offline-capable RAG support assistant.
+*Python, Scikit-Learn, LangGraph, ChromaDB, Sentence-Transformers*
 
 ---
 
