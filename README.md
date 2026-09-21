@@ -32,6 +32,11 @@ A content platform combining standard publishing with Retrieval-Augmented Genera
 A scalable productivity tool featuring Socket.IO real-time sync, role-based access control, and an integrated AI assistant.
 *MERN Stack, Socket.IO, Google Gemini*
 
+### [zepto-data-ai-platform](https://github.com/Sujit-S3/zepto-data-ai-platform)
+**E-Commerce Data Pipeline & AI Support Agent**
+A full data engineering and AI automation platform that scrapes, processes, and structures product catalogs, leveraging a LangChain AI graph for intelligent customer support.
+*Python, LangChain, Pinecone, Bright Data, OpenAI*
+
 ---
 
 ## Core Competencies
