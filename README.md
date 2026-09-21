@@ -1,5 +1,5 @@
 # Surya Sujit
-**Software Engineer**
+**Computer Science & Systems Engineering Student | Full-Stack & AI Developer**
 
 I am a Full-Stack Developer specializing in modern web architecture, artificial intelligence integrations, and scalable cloud systems. Currently pursuing a B.Tech in Computer Science and Systems Engineering at Andhra University (Class of 2028).
 
