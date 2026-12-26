@@ -3,6 +3,8 @@
 
 I am a Full-Stack Developer specializing in modern web architecture, artificial intelligence integrations, and scalable cloud systems. Currently pursuing a B.Tech in Computer Science and Systems Engineering at Andhra University (Class of 2028).
 
+**Portfolio:** [View my projects and experience](https://surya-sujit-portfolio.vercel.app/)
+
 ---
 
 ## Featured Work
