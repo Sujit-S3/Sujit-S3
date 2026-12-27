@@ -4,6 +4,9 @@
 
 ### AI / ML + Full-Stack Developer · B.Tech CSE, Andhra University (2028)
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2563EB&center=true&vCenter=true&width=520&lines=AI%2FML+%2B+Full-Stack+Developer;RAG+%C2%B7+LLM+Gateways+%C2%B7+Multi-Agent+Systems;Open+to+Internships" alt="Typing animation" />
+
+
 I'm a 3rd-year CSE student from Visakhapatnam. I mostly build AI + full-stack projects and try to keep proper tests and notes for each one.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/surya-sujit-s-400361381)
@@ -68,3 +71,12 @@ I'm a 3rd-year CSE student from Visakhapatnam. I mostly build AI + full-stack pr
 **AI/ML and full-stack internships** — big-company programs and paid work-from-home roles. Available for summer 2027 and 6-month internships, willing to relocate.
 
 If you find something useful here, feel free to star it or open an issue. Feedback helps me improve.
+
+<div align="center">
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Sujit-S3&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" />
+<img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=Sujit-S3&theme=transparent&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=80&section=footer" alt="" />
