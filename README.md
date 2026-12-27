@@ -18,6 +18,16 @@ I'm a 3rd-year CSE student from Visakhapatnam. I mostly build AI + full-stack pr
 
 ---
 
+## Portfolio preview
+
+[![Actual public portfolio homepage](docs/media/portfolio-preview.jpg)](https://surya-sujit-portfolio.vercel.app/)
+
+The current public portfolio gathers the project links, technical skills and professional journey. The screenshot was captured from the served portfolio assets; individual project repositories contain the implementation and test evidence.
+
+[Visit the portfolio →](https://surya-sujit-portfolio.vercel.app/)
+
+---
+
 ## 🚀 Featured Projects
 
 | Project | What it proves | Stack | Proof |
