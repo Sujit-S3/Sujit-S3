@@ -1,58 +1,70 @@
-# Surya Sujit
-**Computer Science & Systems Engineering Student | Full-Stack & AI Developer**
+<div align="center">
 
-I am a Full-Stack Developer specializing in modern web architecture, artificial intelligence integrations, and scalable cloud systems. Currently pursuing a B.Tech in Computer Science and Systems Engineering at Andhra University (Class of 2028).
+# 👋 Hi, I'm Surya Sujit Sanapala
 
-**Portfolio:** [View my projects and experience](https://surya-sujit-portfolio.vercel.app/)
+### AI / ML + Full-Stack Developer · B.Tech CSE, Andhra University (2028)
 
----
+**I build production-style AI systems — RAG pipelines, LLM gateways, multi-agent workflows — and full-stack products, with tests, docs and honest engineering notes.**
 
-## Featured Work
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/surya-sujit-s-400361381)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://surya-sujit-portfolio.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-sssujit.work%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sssujit.work@gmail.com)
+![Visakhapatnam](https://img.shields.io/badge/📍-Visakhapatnam%2C%20India-2563EB?style=for-the-badge)
 
-### [NexORA](https://github.com/Sujit-S3/NexORA)
-**AI-Driven Luxury E-Commerce Platform**
-An ultra-premium e-commerce platform featuring a Gemini-powered shopping concierge, custom precision sizing matrix, and secure Razorpay integration.
-*React 19, Node.js, Express, MongoDB, Gemini AI, Tailwind CSS*
-
-### [NEXPULSE AI](https://github.com/Sujit-S3/NEXPULSE)
-**Social Media Analytics & Enterprise Control Plane**
-A comprehensive analytics dashboard with real-time data ingestion, zero-trust RBAC, and background job queues via BullMQ.
-*React 19, Vite, Node.js, Redis, MongoDB, Zod*
-
-### [cognexa](https://github.com/Sujit-S3/cognexa)
-**AI-Assisted Learning Management System**
-An enterprise-grade LMS supporting instructor authoring workspaces, drag-and-drop curriculum building, and intelligent tutoring via an authenticated AI gateway.
-*React 19, TypeScript, Express, MongoDB, Zustand, TanStack Query*
-
-### [nexblog-ai](https://github.com/Sujit-S3/nexblog-ai)
-**Enterprise AI Knowledge & Content OS**
-A content platform combining standard publishing with Retrieval-Augmented Generation (RAG) and multi-agent AI evaluation pipelines.
-*React, Node.js, RAG, BullMQ, Multi-Agent Workflows*
-
-### [NexTASK](https://github.com/Sujit-S3/NexTASK)
-**Real-Time Collaborative Task Management**
-A scalable productivity tool featuring Socket.IO real-time sync, role-based access control, and an integrated AI assistant.
-*MERN Stack, Socket.IO, Google Gemini*
-
-### [zepto-data-ai-platform](https://github.com/Sujit-S3/zepto-data-ai-platform)
-**E-Commerce Data Pipeline & AI Support Agent**
-A complete Data Engineering and ML Capstone Project covering a full AI/ML stack: scraping book catalogs to an SQLite database, training predictive models on customer data, and building an offline-capable RAG support assistant.
-*Python, Scikit-Learn, LangGraph, ChromaDB, Sentence-Transformers*
+</div>
 
 ---
 
-## Core Competencies
+## 🚀 Featured Projects
 
-- **Languages:** TypeScript, JavaScript (ES6+), Python, Java, C++
-- **Frontend:** React (18/19), Vite, Tailwind CSS, Zustand, Redux, Framer Motion
-- **Backend:** Node.js, Express.js, RESTful APIs, WebSockets (Socket.IO)
-- **Databases:** MongoDB Atlas, PostgreSQL, Redis
-- **Cloud & DevOps:** AWS, Docker, Vercel, Render, CI/CD (GitHub Actions)
-- **AI Integration:** LLM orchestration (Gemini, OpenAI, Anthropic), RAG pipelines, multi-agent workflows
+| Project | What it proves | Stack | Proof |
+|---|---|---|---|
+| 🛡️ [**SentinelX**](https://github.com/Sujit-S3/SentinelX) | Enterprise SOC threat detection, event streaming, RBAC, audit trails | TypeScript · React · Express · PostgreSQL · Redis · BullMQ | 800+ backend tests in repo |
+| 🔎 [**Hybrid Search RAG Pipeline**](https://github.com/Sujit-S3/hybrid-search-rag-pipeline) | BM25 + dense retrieval, RRF, reranking, cited answers, refusal on weak retrieval | Python · FastAPI-ready | **24 tests passing**, offline eval |
+| 🚦 [**LLM Gateway — Smart Fallbacks**](https://github.com/Sujit-S3/llm-gateway-smart-fallbacks) | Provider failover, per-team budgets, rate limits, cost ledger, observability | Python · Redis · Prometheus/Grafana | **17 tests passing**, offline demo |
+| 🤖 [**Multi-Agent Workflow System**](https://github.com/Sujit-S3/multi-agent-workflow-system) | Supervisor + workers, validated tools, human approval, checkpointing, memory | Python · SQLite | **28 tests passing**, offline |
+| 🛍️ [**NexORA**](https://github.com/Sujit-S3/NexORA) | AI shopping concierge e-commerce, payments, admin analytics | React 19 · Node · MongoDB · Gemini · Razorpay | Jest + Vitest suites |
+| 📝 [**NexBlog AI**](https://github.com/Sujit-S3/nexblog-ai) | AI blogging + RAG knowledge base, multi-provider generation — **live** | React · Express · MongoDB · BullMQ | [Live site](https://nexblog-eight.vercel.app) |
+| 📊 [**Zepto Data & AI Platform**](https://github.com/Sujit-S3/zepto-data-ai-platform) | Data pipeline, ML modelling, LangGraph + ChromaDB RAG assistant (personal capstone) | Python · scikit-learn · LangGraph | Capstone notebooks + app |
 
----
+> Every project README states what is tested, what runs offline, and what is an optional adapter — no inflated claims.
 
-## Connect
+## 🧠 What I Work With
 
-- **LinkedIn:** [surya-sujit-s-400361381](https://linkedin.com/in/surya-sujit-s-400361381)
-- **Email:** [sssujit.work@gmail.com](mailto:sssujit.work@gmail.com)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+- **AI/ML:** RAG (hybrid search, reranking, evals), LLM orchestration & fallbacks, multi-agent workflows, prompt engineering, ML fundamentals
+- **Full-stack:** React, Node/Express, REST + WebSockets, JWT/RBAC, payments, admin dashboards
+- **Data & cloud:** SQL/NoSQL, Power BI/Tableau, GCP, Kubernetes/GKE, Terraform basics, CI/CD
+
+## 🎓 Background
+
+- **B.Tech, Computer Science & Systems Engineering** — Andhra University College of Engineering (A), graduating **April 2028** · CGPA **7.90/10**
+- **Certificate Program in AI & ML (Vishlesan I-Hub, IIT Patna)** — all evaluations completed, certificate awaited
+- **Full-Stack Development Intern** — Uptricks Services (Jun–Aug 2026) · Cognifyz IT Solutions (Nov–Dec 2026), both work-from-home
+- Certifications: Microsoft AI & ML Engineering · Google Cloud Database Engineer · Google Data Analytics · Meta Full Stack Developer · IBM JavaScript/React/Node
+
+## 📈 GitHub Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sujit-S3/Sujit-S3/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sujit-S3/Sujit-S3/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Sujit-S3/Sujit-S3/output/github-contribution-grid-snake.svg" />
+</picture>
+
+## 🤝 Open To
+
+**AI/ML and full-stack internships** — big-company programs and paid work-from-home roles. Available for summer 2027 and 6-month internships, willing to relocate.
+
+⭐ If a project helps you, a star is appreciated — and issues/PRs with real feedback are welcome.
