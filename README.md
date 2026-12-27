@@ -62,7 +62,7 @@ I'm a 3rd-year CSE student from Visakhapatnam. I mostly build AI + full-stack pr
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Sujit-S3&theme=flat&no-frame=true&column=6" alt="GitHub trophies" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sujit-S3&theme=default" alt="GitHub profile details" />
 
 </div>
 
@@ -82,8 +82,8 @@ If you find something useful here, feel free to star it or open an issue. Feedba
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Sujit-S3&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" />
-<img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=Sujit-S3&theme=transparent&hide_border=true" alt="GitHub streak" />
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sujit-S3&theme=default" alt="GitHub stats" />
+<img height="160" src="https://streak-stats.demolab.com/?user=Sujit-S3&theme=transparent&hide_border=true" alt="GitHub streak" />
 
 </div>
 
