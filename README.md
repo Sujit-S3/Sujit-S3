@@ -58,6 +58,14 @@ I'm a 3rd-year CSE student from Visakhapatnam. I mostly build AI + full-stack pr
 - **Full-Stack Development Intern** — Uptricks Services (Jun–Aug 2026) · Cognifyz IT Solutions (Nov–Dec 2026), both work-from-home
 - Certifications: Microsoft AI & ML Engineering · Google Cloud Database Engineer · Google Data Analytics · Meta Full Stack Developer · IBM JavaScript/React/Node
 
+## 🏆 Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Sujit-S3&theme=flat&no-frame=true&column=6" alt="GitHub trophies" />
+
+</div>
+
 ## 📈 GitHub Activity
 
 <picture>
