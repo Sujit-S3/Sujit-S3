@@ -28,6 +28,7 @@ I'm a 3rd-year CSE student from Visakhapatnam. I mostly build AI + full-stack pr
 | 🤖 [**Multi-Agent Workflow System**](https://github.com/Sujit-S3/multi-agent-workflow-system) | Supervisor + workers, validated tools, human approval, checkpointing, memory | Python · SQLite | **28 tests passing**, offline |
 | 🛍️ [**NexORA**](https://github.com/Sujit-S3/NexORA) | AI shopping concierge e-commerce, payments, admin analytics — **live** | React 19 · Node · MongoDB · Gemini · Razorpay | Jest + Vitest suites · [Live site](https://nex-ora-jade.vercel.app) |
 | 📝 [**NexBlog AI**](https://github.com/Sujit-S3/nexblog-ai) | AI blogging + RAG knowledge base, multi-provider generation — **live** | React · Express · MongoDB · BullMQ | [Live site](https://nexblog-eight.vercel.app) |
+| 🎓 [**Cognexa**](https://github.com/Sujit-S3/cognexa) | AI-powered LMS: curriculum builder, AI tutor, assessments, role-based access | React · Express · MongoDB | API 224/224 · web 46/46 tests |
 | 📊 [**Zepto Data & AI Platform**](https://github.com/Sujit-S3/zepto-data-ai-platform) | Data pipeline, ML modelling, LangGraph + ChromaDB RAG assistant (personal capstone) | Python · scikit-learn · LangGraph | Capstone notebooks + app |
 
 > I try to write in each README what actually runs and what is still pending, so it's easy to check.
