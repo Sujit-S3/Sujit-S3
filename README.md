@@ -4,7 +4,7 @@
 
 ### AI / ML + Full-Stack Developer · B.Tech CSE, Andhra University (2028)
 
-**I build production-style AI systems — RAG pipelines, LLM gateways, multi-agent workflows — and full-stack products, with tests, docs and honest engineering notes.**
+I'm a 3rd-year CSE student from Visakhapatnam. I mostly build AI + full-stack projects and try to keep proper tests and notes for each one.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/surya-sujit-s-400361381)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://surya-sujit-portfolio.vercel.app/)
@@ -27,7 +27,7 @@
 | 📝 [**NexBlog AI**](https://github.com/Sujit-S3/nexblog-ai) | AI blogging + RAG knowledge base, multi-provider generation — **live** | React · Express · MongoDB · BullMQ | [Live site](https://nexblog-eight.vercel.app) |
 | 📊 [**Zepto Data & AI Platform**](https://github.com/Sujit-S3/zepto-data-ai-platform) | Data pipeline, ML modelling, LangGraph + ChromaDB RAG assistant (personal capstone) | Python · scikit-learn · LangGraph | Capstone notebooks + app |
 
-> Every project README states what is tested, what runs offline, and what is an optional adapter — no inflated claims.
+> I try to write in each README what actually runs and what is still pending, so it's easy to check.
 
 ## 🧠 What I Work With
 
@@ -67,4 +67,4 @@
 
 **AI/ML and full-stack internships** — big-company programs and paid work-from-home roles. Available for summer 2027 and 6-month internships, willing to relocate.
 
-⭐ If a project helps you, a star is appreciated — and issues/PRs with real feedback are welcome.
+If you find something useful here, feel free to star it or open an issue. Feedback helps me improve.
