@@ -32,14 +32,14 @@ The current public portfolio gathers the project links, technical skills and pro
 
 | Project | What it proves | Stack | Proof |
 |---|---|---|---|
-| 🛡️ [**SentinelX**](https://github.com/Sujit-S3/SentinelX) | Enterprise SOC threat detection, event streaming, RBAC, audit trails | TypeScript · React · Express · PostgreSQL · Redis · BullMQ | 800+ backend tests in repo |
-| 🔎 [**Hybrid Search RAG Pipeline**](https://github.com/Sujit-S3/hybrid-search-rag-pipeline) | BM25 + dense retrieval, RRF, reranking, cited answers, refusal on weak retrieval | Python · FastAPI-ready | **24 tests passing**, offline eval |
-| 🚦 [**LLM Gateway — Smart Fallbacks**](https://github.com/Sujit-S3/llm-gateway-smart-fallbacks) | Provider failover, per-team budgets, rate limits, cost ledger, observability | Python · Redis · Prometheus/Grafana | **17 tests passing**, offline demo |
-| 🤖 [**Multi-Agent Workflow System**](https://github.com/Sujit-S3/multi-agent-workflow-system) | Supervisor + workers, validated tools, human approval, checkpointing, memory | Python · SQLite | **28 tests passing**, offline |
-| 🛍️ [**NexORA**](https://github.com/Sujit-S3/NexORA) | AI shopping concierge e-commerce, payments, admin analytics — **live** | React 19 · Node · MongoDB · Gemini · Razorpay | Jest + Vitest suites · [Live site](https://nex-ora-jade.vercel.app) |
+| 🛡️ [**SentinelX**](https://github.com/Sujit-S3/SentinelX) | SOC training platform, event-driven detection, RBAC, audit trails | TypeScript · React · Express · PostgreSQL · Redis · BullMQ | 800+ backend tests in repo |
+| 🔎 [**Hybrid Search RAG Pipeline**](https://github.com/Sujit-S3/hybrid-search-rag-pipeline) | BM25 + sparse character vectors, RRF, exact extractive citations, explicit insufficient evidence | Python · local CLI | **12 offline tests passing** |
+| 🚦 [**LLM Gateway — Smart Fallbacks**](https://github.com/Sujit-S3/llm-gateway-smart-fallbacks) | Explicit provider routing, bounded retries, fallback and refusal handling | Python · local CLI | **10 offline tests passing**, live providers opt-in |
+| 🤖 [**Multi-Agent Workflow System**](https://github.com/Sujit-S3/multi-agent-workflow-system) | Deterministic plan/analyze/review workers, dependency graph, retries, execution report | Python · local CLI | **9 offline tests passing** |
+| 🛍️ [**NexORA**](https://github.com/Sujit-S3/NexORA) | E-commerce catalog, wishlist, cart, orders and admin workflows; hosted frontend | React 19 · Node · MongoDB · Gemini · Razorpay integration | Jest + Vitest suites · [Frontend](https://nex-ora-jade.vercel.app) |
 | 📝 [**NexBlog AI**](https://github.com/Sujit-S3/nexblog-ai) | AI blogging + RAG knowledge base, multi-provider generation — **live** | React · Express · MongoDB · BullMQ | [Live site](https://nexblog-eight.vercel.app) |
-| 🎓 [**Cognexa**](https://github.com/Sujit-S3/cognexa) | AI-powered LMS: curriculum builder, AI tutor, assessments, role-based access | React · Express · MongoDB | API 224/224 · web 46/46 tests |
-| 📊 [**Zepto Data & AI Platform**](https://github.com/Sujit-S3/zepto-data-ai-platform) | Data pipeline, ML modelling, LangGraph + ChromaDB RAG assistant (personal capstone) | Python · scikit-learn · LangGraph | Capstone notebooks + app |
+| 🎓 [**Cognexa**](https://github.com/Sujit-S3/cognexa) | LMS: curriculum builder, assessments, role-based access; AI tutor requires provider configuration | React · Express · PostgreSQL (Drizzle) · Redis | [Repository tests](https://github.com/Sujit-S3/cognexa/actions) |
+| 📊 [**Zepto Data & AI Platform**](https://github.com/Sujit-S3/zepto-data-ai-platform) | Data pipeline, ML modelling, ChromaDB retrieval and FastAPI assistant (personal capstone) | Python · scikit-learn · ChromaDB | Verified notebooks, retrieval and API contracts; generation mock-tested |
 
 > I try to write in each README what actually runs and what is still pending, so it's easy to check.
 
