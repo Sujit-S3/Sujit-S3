@@ -24,7 +24,7 @@ I'm a 3rd-year CSE student from Visakhapatnam. I mostly build AI + full-stack pr
 
 The current public portfolio gathers the project links, technical skills and professional journey. The screenshot was captured from the served portfolio assets; individual project repositories contain the implementation and test evidence.
 
-[Visit the portfolio →](https://surya-sujit-portfolio.vercel.app/)
+[Visit the portfolio →](https://surya-sujit-portfolio.vercel.app/) · [Azure mirror](https://purple-wave-0da8fe200.8.azurestaticapps.net) · [Portfolio source](https://github.com/Sujit-S3/surya-sujit-portfolio)
 
 ---
 
@@ -33,7 +33,7 @@ The current public portfolio gathers the project links, technical skills and pro
 | Project | What it proves | Stack | Proof |
 |---|---|---|---|
 | 🛡️ [**SentinelX**](https://github.com/Sujit-S3/SentinelX) | SOC training platform, event-driven detection, RBAC, audit trails | TypeScript · React · Express · PostgreSQL · Redis · BullMQ | 800+ backend tests in repo |
-| 🔎 [**Hybrid Search RAG Pipeline**](https://github.com/Sujit-S3/hybrid-search-rag-pipeline) | BM25 + sparse character vectors, RRF, exact extractive citations, explicit insufficient evidence | Python · local CLI | **12 offline tests passing** |
+| 🔎 [**Hybrid Search RAG Pipeline**](https://github.com/Sujit-S3/hybrid-search-rag-pipeline) | BM25 + sparse character vectors, RRF, exact extractive citations, explicit insufficient evidence | Python · local CLI | **13 offline tests passing** |
 | 🚦 [**LLM Gateway — Smart Fallbacks**](https://github.com/Sujit-S3/llm-gateway-smart-fallbacks) | Explicit provider routing, bounded retries, fallback and refusal handling | Python · local CLI | **10 offline tests passing**, live providers opt-in |
 | 🤖 [**Multi-Agent Workflow System**](https://github.com/Sujit-S3/multi-agent-workflow-system) | Deterministic plan/analyze/review workers, dependency graph, retries, execution report | Python · local CLI | **9 offline tests passing** |
 | 🛍️ [**NexORA**](https://github.com/Sujit-S3/NexORA) | E-commerce catalog, wishlist, cart, orders and admin workflows; hosted frontend | React 19 · Node · MongoDB · Gemini · Razorpay integration | Jest + Vitest suites · [Frontend](https://nex-ora-jade.vercel.app) |
